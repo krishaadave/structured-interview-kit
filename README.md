@@ -59,7 +59,7 @@ class F,G,H out
 | File | What it is |
 | --- | --- |
 | `structured-interview-kit.pdf` | Competency model, eight questions, anchors, scorecard, debrief rules |
-| `charts/interview-competencies.png` | The competency chart |
+| `interview-competencies.png` | The competency chart |
 
 ## Limitations
 
