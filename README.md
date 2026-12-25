@@ -14,10 +14,10 @@ Unstructured interviews mostly measure how well someone interviews. Whoever spea
 
 ## What I did
 
-- Took the six competencies the posting corpus asks for most often, so the interview tests what the job advertises.
+- Took the six competencies the posting corpus asks for most often, plus stakeholder management and ownership, which the corpus does not measure and which are scored from a work sample instead, so every question and every scorecard row maps to a named competency.
 - Wrote eight questions with probes and a description of what a strong and a weak answer sounds like.
 - Wrote five rating anchors, 1 to 5, that describe evidence rather than feeling.
-- Weighted the scorecard to 100 from the frequency table, with a cut score of 60 to progress and 75 to fast-track, and any competency at 1 a no regardless of the total.
+- Weighted the scorecard to 100 from the frequency table, with a cut score of 60 to progress and 75 to fast-track, and no single competency vetoes a candidate: a 1 is discussed as evidence, not treated as an automatic no.
 - Tested the anchors by asking three people to score the same two written answers; where scores disagreed by more than a point, the anchor was rewritten.
 
 ## Results
@@ -29,9 +29,9 @@ Unstructured interviews mostly measure how well someone interviews. Whoever spea
 | Coordination and follow-through | 57% | 15 |
 | Candidate communication | 39% | 15 |
 | Tracker and ATS hygiene | 36% | 10 |
-| Data and reporting | 71% | 10 |
+| Data and reporting | 35% | 10 |
 | Stakeholder management | 53% | 5 |
-| Ownership | - | 5 |
+| Ownership | not coded, work sample | 5 |
 | **Total** | | **100** |
 
 ## How it works
@@ -63,4 +63,4 @@ class F,G,H out
 
 ## Limitations
 
-This is a kit, not a validated instrument. It has been tested on two written answers with three scorers, not on real hiring decisions. The weights follow what the postings ask for, which is a starting point, not proof that they predict performance.
+The cut scores are provisional and should be recalibrated on the first ten real candidates. Three of the eight questions assume recruiter access a graduate may not have had, so each has a work sample alternative. This is a kit, not a validated instrument. It has been tested on two written answers with three scorers, not on real hiring decisions. The weights follow what the postings ask for, which is a starting point, not proof that they predict performance.
