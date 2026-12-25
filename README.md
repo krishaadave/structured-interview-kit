@@ -6,6 +6,8 @@
 >
 > An interview kit built on the competencies the postings ask for most, with a scorecard weighted to 100 and a debrief protocol that stops the first voice in the room setting the score.
 
+> **Data: derived from real public postings.** The competency frequencies come from the 75-posting public corpus in `talent-acquisition-market-study`. The questions, probes and rating anchors are my own design; they are not taken from a published instrument and have not been validated on real hiring decisions.
+
 ![Competencies the postings name](interview-competencies.png)
 
 ## The problem
